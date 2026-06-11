@@ -1,0 +1,29 @@
+## .NET build results
+**/bin/
+**/obj/
+**/out/
+
+## Visual Studio / Rider / VS Code
+**/.vs/
+**/.vscode/
+**/.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Environment files (secrets)
+.env
+*.env
+!.env.example
+
+## SQLite database files
+WebApi/Data/DatabaseItself/*.db
+WebApi/Data/DatabaseItself/*.db-shm
+WebApi/Data/DatabaseItself/*.db-wal
+
+## Logs
+*.log
+
+## Misc local-only folders
+myTasks/

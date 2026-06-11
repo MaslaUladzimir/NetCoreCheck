@@ -1,0 +1,15 @@
+services:
+  webapi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:-dev-only-super-secret-signing-key-do-not-use-in-prod}
+    volumes:
+      - freespace-db:/app/Data/DatabaseItself
+
+volumes:
+  freespace-db:
